@@ -3,7 +3,7 @@ There really is no point in reading this, as this repository was made so we coul
 
 ***
 
-## How to use this (written properly)
+## How to Use This
 1. Set up [EV3RT](https://ev3rt-git.github.io/get_started/), which this runs on. (DISCLAIMER: All Rights and Credits belong to the EV3RT Project)
 2. Clone this repository
 * `cd ~`
