@@ -3,6 +3,9 @@ There really is no point in reading this, as this repository was made so we coul
 
 ## How to use this
 1. Install follow instructions to set up [EV3RT](https://ev3rt-git.github.io/get_started/), which this runs on. (DISCLAIMER: All Rights and Credits belong to the EV3RT Project)
-2. Clone this repository using [GitHub Desktop](https://desktop.github.com/).
-   (git clone 
-3. Open Cygwin
+3. Clone this repository using [GitHub Desktop](https://desktop.github.com/).
+   a. cd ~
+   b. mkdir SPARK
+   c. cd SPARK
+   d. git clone https://github.com/xsgao-github/ev3rt-hrp2-sdk
+4. Open the code
