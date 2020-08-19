@@ -12,4 +12,19 @@ There really is no point in reading this, as this repository was made so we coul
 * `git clone https://github.com/xsgao-github/ev3rt-hrp2-sdk`
 3. Open code
 4. Realize our code was not intended for others to use and has very little to no documentation
-5. You now have a useless copy of our code. Feel free to adapt it to your needs!
+5. You now have a useless copy of our code. Feel free to adapt it to your needs*!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+*fine print: opening the code might or might not set of infinty nukes. open at your own risk.
